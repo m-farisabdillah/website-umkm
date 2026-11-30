@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="description" content="Daftar layanan Frist Digital Store: paket pulsa reguler, paket data internet, dan perpanjangan masa aktif kartu untuk semua operator." />
+  <title>Layanan Frist Digital Store | Pulsa, Data, dan Masa Aktif</title>
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+  <a class="visually-hidden-focusable position-absolute top-0 start-0 z-3 p-2 bg-primary text-white" href="#konten">Lewati ke konten utama</a>
+
+  <header class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+    <nav class="container" aria-label="Navigasi Utama">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <img src="assets/gambar/logo-website.png" alt="" width="36" height="36" />
+        <span>Frist Digital Store</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-menu" aria-controls="nav-menu" aria-expanded="false" aria-label="Buka menu navigasi">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav-menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="layanan.html">Layanan</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+          <li class="nav-item"><a class="btn btn-primary rounded-pill px-3 ms-lg-2" href="pesan.html">Pesan</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="konten" class="flex-grow-1">
+    <section class="bg-body-tertiary border-bottom" aria-labelledby="layanan-title">
+      <div class="container py-5">
+        <div class="row py-lg-4">
+          <div class="col-lg-8">
+            <p class="text-uppercase fw-bold text-primary small mb-2">Layanan kami</p>
+            <h1 id="layanan-title" class="display-4 fw-bold mb-3">Daftar Layanan Digital</h1>
+            <p class="lead text-secondary mb-0">Pilihan paket pulsa, paket data, dan masa aktif untuk setiap operator dengan proses yang cepat dan harga yang jelas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5" aria-labelledby="katalog-title">
+      <div class="container">
+        <h2 id="katalog-title" class="fw-bold mb-2">Katalog Paket &amp; Top-Up</h2>
+
+        <div class="filter-group" role="group" aria-label="Filter operator">
+          <button type="button" class="filter-button is-active" data-filter="Semua">Semua</button>
+          <button type="button" class="filter-button" data-filter="Telkomsel">Telkomsel</button>
+          <button type="button" class="filter-button" data-filter="Indosat">Indosat</button>
+          <button type="button" class="filter-button" data-filter="XL/Axis">XL/Axis</button>
+          <button type="button" class="filter-button" data-filter="Tri">Tri</button>
+          <button type="button" class="filter-button" data-filter="Smartfren">Smartfren</button>
+        </div>
+
+        <p id="catalog-status" class="catalog-status" aria-live="polite">Menunggu data layanan dimuat...</p>
+        <p id="layanan-ringkasan" class="text-secondary">0 layanan ditampilkan.</p>
+
+        <div id="layanan-dinamis" class="service-grid"></div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-body-tertiary border-top border-bottom" aria-labelledby="perbandingan-title">
+      <div class="container">
+        <h2 id="perbandingan-title" class="fw-bold mb-3">Perbandingan Layanan &amp; Estimasi Proses Operator</h2>
+
+        <div class="table-responsive">
+          <table class="table table-bordered table-hover align-middle mb-0">
+            <caption>Perbandingan layanan dan estimasi proses per operator.</caption>
+            <thead class="table-light">
+              <tr>
+                <th scope="col">Operator</th>
+                <th scope="col">Layanan Tersedia</th>
+                <th scope="col">Estimasi Proses</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Telkomsel</th>
+                <td>Pulsa Reguler, Paket Data, Masa Aktif</td>
+                <td>1–3 Menit</td>
+              </tr>
+              <tr>
+                <th scope="row">Indosat</th>
+                <td>Pulsa Reguler, Paket Data, Masa Aktif</td>
+                <td>1–5 Menit</td>
+              </tr>
+              <tr>
+                <th scope="row">XL/Axis</th>
+                <td>Pulsa Reguler, Paket Data, Masa Aktif</td>
+                <td>1–5 Menit</td>
+              </tr>
+              <tr>
+                <th scope="row">Tri</th>
+                <td>Pulsa Reguler, Paket Data, Masa Aktif</td>
+                <td>1–3 Menit</td>
+              </tr>
+              <tr>
+                <th scope="row">Smartfren</th>
+                <td>Pulsa Reguler, Paket Data</td>
+                <td>2–5 Menit</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-body-tertiary border-top">
+    <div class="container py-5">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <a class="navbar-brand d-inline-flex align-items-center gap-2 fw-bold mb-2" href="index.html">
+            <img src="assets/gambar/logo-website.png" alt="" width="36" height="36" />
+            <span>Frist Digital Store</span>
+          </a>
+          <p class="text-secondary mb-0">Top-up pulsa, paket data, dan masa aktif kartu untuk semua operator dengan proses yang sederhana.</p>
+        </div>
+
+        <nav class="col-6 col-lg-3" aria-label="Navigasi Footer">
+          <h2 class="text-uppercase small fw-bold text-secondary mb-3">Jelajahi</h2>
+          <ul class="list-unstyled d-grid gap-2 mb-0">
+            <li><a class="link-body-emphasis text-decoration-none" href="index.html">Beranda</a></li>
+            <li><a class="link-body-emphasis text-decoration-none" href="tentang.html">Tentang</a></li>
+            <li><a class="link-body-emphasis text-decoration-none" href="layanan.html" aria-current="page">Layanan</a></li>
+            <li><a class="link-body-emphasis text-decoration-none" href="galeri.html">Galeri</a></li>
+            <li><a class="link-body-emphasis text-decoration-none" href="pesan.html">Pesan</a></li>
+          </ul>
+        </nav>
+
+        <div class="col-6 col-lg-4">
+          <h2 class="text-uppercase small fw-bold text-secondary mb-3">Bantuan</h2>
+          <p class="text-secondary">Punya pertanyaan atau butuh bantuan? Formulir simulasi tersedia di halaman Pesan.</p>
+          <a class="link-primary fw-bold text-decoration-none" href="pesan.html">Coba pesan</a>
+        </div>
+      </div>
+
+      <div class="border-top mt-4 pt-3 d-flex flex-column flex-sm-row justify-content-between gap-2 small text-secondary">
+        <p class="mb-0">© 2026 Frist Digital Store. Semua hak dilindungi.</p>
+        <p class="mb-0">Pulsa · Paket data · Masa aktif</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>

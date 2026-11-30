@@ -4,122 +4,163 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Kopi Nusantara - Website UMKM Tumbuh</title>
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="description" content="Frist Digital Store melayani top-up pulsa reguler, paket data internet, dan perpanjangan masa aktif kartu untuk semua operator." />
+  <title>Frist Digital Store | Pulsa, Data, dan Masa Aktif</title>
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 
-<body>
-  <header class="navbar">
-    <nav aria-label="Navigasi Utama">
-      <a href="index.html" class="brand"><span class="brand-icon">☕</span> Kopi Nusantara</a>
-      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
-        <span></span>
-        <span></span>
-        <span></span>
+<body class="d-flex flex-column min-vh-100">
+  <a class="visually-hidden-focusable position-absolute top-0 start-0 z-3 p-2 bg-primary text-white" href="#konten">Lewati ke konten utama</a>
+
+  <header class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+    <nav class="container" aria-label="Navigasi Utama">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <img src="assets/gambar/logo-website.png" alt="" width="36" height="36" />
+        <span>Frist Digital Store</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-menu" aria-controls="nav-menu" aria-expanded="false" aria-label="Buka menu navigasi">
+        <span class="navbar-toggler-icon"></span>
       </button>
-      <ul class="menu" id="nav-menu">
-        <li><a href="index.html" class="active" aria-current="page">Beranda</a></li>
-        <li><a href="produk.html">Produk</a></li>
-        <li><a href="tentang.html">Tentang Kami</a></li>
-        <li><a href="galeri.html">Galeri</a></li>
-        <li><a href="kontak.html" class="btn-kontak">Kontak</a></li>
-      </ul>
+      <div class="collapse navbar-collapse" id="nav-menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="layanan.html">Layanan</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+          <li class="nav-item"><a class="btn btn-primary rounded-pill px-3 ms-lg-2" href="pesan.html">Pesan</a></li>
+        </ul>
+      </div>
     </nav>
   </header>
-  <main class="page">
-    <header class="hero">
-      <img src="assets/gambar/gambar_cafe.jpg" srcset="assets/gambar/gambar_cafe_sm.jpg 800w, assets/gambar/gambar_cafe.jpg 2752w" alt="Gambar Cafe Kopi Nusantara">
-      <div class="konten">
-        <p class="eyebrow">UMKM Pekalongan</p>
-        <h1>Kopi Nusantara</h1>
-        <p>Kopi lokal pilihan untuk teman belajar, bekerja, dan berdiskusi.</p>
-        <button id="promoButton" type="button">Klaim Promo Kopi hari ini</button>
-      </div>
-    </header>
 
-    <section aria-labelledby="Stat-title" class="card">
-      <article class="stat">
-        <ul>
-          <li>
-            <strong>50+</strong>
-            <h4>Cabang Outlet</h4>
-            <span>Tersebar di berbagai kota di Indonesia.</span>
-          </li>
-        </ul>
-        <ul>
-          <li>
-            <strong>10+</strong>
-            <h4>Pilihan Menu</h4>
-            <span>Racikan berkualitas untuk setiap selera.</span>
-          </li>
-        </ul>
-        <ul>
-          <li>
-            <strong>5★</strong>
-            <h4>Rating Kepuasan</h4>
-            <span>Pelayanan prima untuk pengalaman terbaik Anda.</span>
-          </li>
-        </ul>
-      </article>
-    </section>
+  <main id="konten" class="flex-grow-1">
+    <section class="bg-body-tertiary border-bottom">
+      <div class="container py-5">
+        <div class="row align-items-center g-4 g-lg-5 py-lg-4">
+          <div class="col-lg-7">
+            <p class="text-uppercase fw-bold text-primary small mb-2">Layanan top-up semua operator</p>
+            <h1 class="display-4 fw-bold mb-3">Top-up pulsa, data, dan masa aktif.</h1>
+            <p class="lead text-secondary mb-4">Frist Digital Store memproses isi ulang pulsa reguler, paket data, dan perpanjangan masa aktif dengan harga yang jelas sejak awal.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <a class="btn btn-primary btn-lg rounded-pill px-4" href="layanan.html">Lihat layanan</a>
+              <a class="btn btn-outline-secondary btn-lg rounded-pill px-4 bg-white" href="pesan.html">Coba pesan</a>
+            </div>
+          </div>
 
-    <section aria-labelledby="produk-title" class="card">
-      <h2 id="produk-title">Produk Unggulan</h2>
-      <ul class="products">
-        <li>Kopi Tubruk</li>
-        <li>Americano</li>
-        <li>Cappuccino</li>
-      </ul>
-    </section>
-
-    <section aria-labelledby="lokasi-title" class="card">
-      <h2 id="lokasi-title">Jam Buka & Lokasi</h2>
-      <div class="info-dua-kolom">
-        <div class="info-box">
-          <h3>Jam Buka</h3>
-          <p>Senin - Minggu</p>
-          <p><strong>24 Jam x 7 Hari</strong></p>
-        </div>
-        <div class="info-box">
-          <h3>Lokasi</h3>
-          <p>Jl Ruwolaku No 02</p>
-          <p>(Depan UIN Gusdur Pekalongan)</p>
+          <div class="col-lg-5">
+            <aside class="bg-primary text-white rounded-4 p-4 shadow" aria-label="Ringkasan layanan Frist Digital Store">
+              <p class="text-uppercase small fw-semibold text-white-50 mb-2">Satu halaman, tiga kebutuhan</p>
+              <p class="h4 fw-bold mb-3">Pulsa, paket data, dan masa aktif kartu.</p>
+              <ul class="list-group list-group-flush border-top border-white border-opacity-25 mb-3">
+                <li class="list-group-item d-flex justify-content-between gap-3 bg-transparent text-white border-white border-opacity-25 px-0">
+                  <span class="fw-semibold">Pulsa reguler</span><span class="text-white-50">Semua nominal</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between gap-3 bg-transparent text-white border-white border-opacity-25 px-0">
+                  <span class="fw-semibold">Paket data</span><span class="text-white-50">Semua operator</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between gap-3 bg-transparent text-white border-white border-opacity-25 px-0">
+                  <span class="fw-semibold">Masa aktif</span><span class="text-white-50">Kartu tetap siap</span>
+                </li>
+              </ul>
+              <div class="d-flex flex-wrap gap-2 mb-3" aria-label="Operator yang didukung">
+                <span class="badge rounded-pill bg-white bg-opacity-10 border border-white border-opacity-25">Telkomsel</span>
+                <span class="badge rounded-pill bg-white bg-opacity-10 border border-white border-opacity-25">Indosat</span>
+                <span class="badge rounded-pill bg-white bg-opacity-10 border border-white border-opacity-25">XL</span>
+                <span class="badge rounded-pill bg-white bg-opacity-10 border border-white border-opacity-25">Tri</span>
+                <span class="badge rounded-pill bg-white bg-opacity-10 border border-white border-opacity-25">Smartfren</span>
+              </div>
+              <p class="small text-white-50 mb-0">Proses 1–5 menit setelah pembayaran dikonfirmasi.</p>
+            </aside>
+          </div>
         </div>
       </div>
     </section>
 
-    <section aria-labelledby="kontak-title" class="card" id="kontak">
-      <h2 id="kontak-title">Kontak Kami</h2>
-      <p>Hubungi kami untuk pesanan dan info:</p>
-      <ul class="kontak-list">
-        <li><strong>Email :</strong> kopinusantara.pekalongan@gmail.com</li>
-        <li><strong>Telepon / WA :</strong> 0812-2901-4883</li>
-      </ul>
-      <a class="tombol-wa" href="https://wa.me/6281229014883">WhatsApp Kopi Nusantara</a>
+    <section class="py-5">
+      <div class="container">
+        <div class="col-lg-8 mb-4">
+          <h2 class="fw-bold mb-2">Top-up yang tidak bikin repot.</h2>
+          <p class="text-secondary mb-0">Tiga hal yang kami jaga di setiap pesanan.</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <div class="border-top pt-3 h-100">
+              <span class="d-block text-primary fw-bold small mb-2">01</span>
+              <h3 class="h5 fw-bold">Proses cepat 1–5 menit</h3>
+              <p class="text-secondary mb-0">Pesanan diproses langsung setelah pembayaran dikonfirmasi, tanpa langkah tambahan yang berbelit.</p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="border-top pt-3 h-100">
+              <span class="d-block text-primary fw-bold small mb-2">02</span>
+              <h3 class="h5 fw-bold">Harga transparan</h3>
+              <p class="text-secondary mb-0">Nominal dan biaya ditampilkan sejak awal, sehingga kamu tahu persis yang akan dibayar.</p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="border-top pt-3 h-100">
+              <span class="d-block text-primary fw-bold small mb-2">03</span>
+              <h3 class="h5 fw-bold">Dukungan semua operator</h3>
+              <p class="text-secondary mb-0">Telkomsel, Indosat, XL, Tri, dan Smartfren tersedia dalam satu tempat yang sama.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-body-tertiary border-top border-bottom">
+      <div class="container">
+        <div class="col-lg-8 mb-4">
+          <h2 class="fw-bold mb-2">Layanan unggulan</h2>
+          <p class="text-secondary mb-0">Sorotan paket populer yang siap dipesan.</p>
+        </div>
+        <div id="layanan-unggulan" class="alert alert-light border text-center mb-0" role="status">
+          Layanan unggulan akan tampil di sini.
+        </div>
+      </div>
     </section>
   </main>
-  <footer class="footer">
-    <div class="footer-container">
-      <div class="footer-menu">
-        <h4>Fitur Website</h4>
-        <ul>
-          <li><a href="index.html" class="active" aria-current="page">Beranda</a></li>
-          <li><a href="produk.html">Produk</a></li>
-          <li><a href="tentang.html">Tentang Kami</a></li>
-          <li><a href="galeri.html">Galeri</a></li>
-          <li><a href="kontak.html">Kontak</a></li>
-        </ul>
+
+  <footer class="bg-body-tertiary border-top">
+    <div class="container py-5">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <a class="navbar-brand d-inline-flex align-items-center gap-2 fw-bold mb-2" href="index.html">
+            <img src="assets/gambar/logo-website.png" alt="" width="36" height="36" />
+            <span>Frist Digital Store</span>
+          </a>
+          <p class="text-secondary mb-0">Top-up pulsa, paket data, dan masa aktif kartu untuk semua operator dengan proses yang sederhana.</p>
+        </div>
+
+        <nav class="col-6 col-lg-3" aria-label="Navigasi Footer">
+          <h2 class="text-uppercase small fw-bold text-secondary mb-3">Jelajahi</h2>
+          <ul class="list-unstyled d-grid gap-2 mb-0">
+            <li><a class="link-body-emphasis text-decoration-none" href="index.html" aria-current="page">Beranda</a></li>
+            <li><a class="link-body-emphasis text-decoration-none" href="tentang.html">Tentang</a></li>
+            <li><a class="link-body-emphasis text-decoration-none" href="layanan.html">Layanan</a></li>
+            <li><a class="link-body-emphasis text-decoration-none" href="galeri.html">Galeri</a></li>
+            <li><a class="link-body-emphasis text-decoration-none" href="pesan.html">Pesan</a></li>
+          </ul>
+        </nav>
+
+        <div class="col-6 col-lg-4">
+          <h2 class="text-uppercase small fw-bold text-secondary mb-3">Bantuan</h2>
+          <p class="text-secondary">Punya pertanyaan atau butuh bantuan? Formulir simulasi tersedia di halaman Pesan.</p>
+          <a class="link-primary fw-bold text-decoration-none" href="pesan.html">Coba pesan</a>
+        </div>
       </div>
-      <div class="footer-logo">
-        <a href="index.html" class="logo-box">
-          <span class="logo-icon">☕</span> 
-          <span class="logo-text">Kopi Nusantara</span>
-        </a>
-        <p class="logo-deskripsi">Kopi lokal pilihan untuk teman belajar, bekerja, dan berdiskusi.</p>
+
+      <div class="border-top mt-4 pt-3 d-flex flex-column flex-sm-row justify-content-between gap-2 small text-secondary">
+        <p class="mb-0">© 2026 Frist Digital Store. Semua hak dilindungi.</p>
+        <p class="mb-0">Pulsa · Paket data · Masa aktif</p>
       </div>
     </div>
-    <p class="footer-copy">© 2026 Kopi Nusantara. Semua hak dilindungi.</p>
   </footer>
+
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
   <script src="js/script.js"></script>
 </body>
 
