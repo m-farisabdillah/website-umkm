@@ -1,0 +1,82 @@
+[
+  {
+    "id": "tls-10",
+    "nama": "Pulsa Telkomsel 10.000",
+    "operator": "Telkomsel",
+    "harga": 12000,
+    "unggulan": true,
+    "tersedia": true,
+    "gambar": "assets/gambar/telkomsel.png",
+    "alt": "Logo Pulsa Reguler Telkomsel 10.000"
+  },
+  {
+    "id": "tls-25",
+    "nama": "Pulsa Telkomsel 25.000",
+    "operator": "Telkomsel",
+    "harga": 26500,
+    "unggulan": false,
+    "tersedia": true,
+    "gambar": "assets/gambar/telkomsel.png",
+    "alt": "Logo Pulsa Reguler Telkomsel 25.000"
+  },
+  {
+    "id": "is-10",
+    "nama": "Pulsa Indosat 10.000",
+    "operator": "Indosat",
+    "harga": 11500,
+    "unggulan": false,
+    "tersedia": true,
+    "gambar": "assets/gambar/indosat.png",
+    "alt": "Logo Pulsa Reguler Indosat 10.000"
+  },
+  {
+    "id": "is-25",
+    "nama": "Pulsa Indosat 25.000",
+    "operator": "Indosat",
+    "harga": 26500,
+    "unggulan": true,
+    "tersedia": true,
+    "gambar": "assets/gambar/indosat.png",
+    "alt": "Logo Pulsa Reguler Indosat 25.000"
+  },
+  {
+    "id": "xl-15",
+    "nama": "Pulsa XL 15.000",
+    "operator": "XL",
+    "harga": 16500,
+    "unggulan": false,
+    "tersedia": true,
+    "gambar": "assets/gambar/xl.png",
+    "alt": "Logo Pulsa Reguler XL 15.000"
+  },
+  {
+    "id": "xl-50",
+    "nama": "Pulsa XL 50.000",
+    "operator": "XL",
+    "harga": 51000,
+    "unggulan": true,
+    "tersedia": true,
+    "gambar": "assets/gambar/xl.png",
+    "alt": "Logo Pulsa Reguler XL 50.000"
+  },
+  {
+    "id": "tri-15",
+    "nama": "Pulsa Tri 15.000",
+    "operator": "Tri",
+    "harga": 16500,
+    "unggulan": true,
+    "tersedia": true,
+    "gambar": "assets/gambar/tri.png",
+    "alt": "Logo Pulsa Reguler Tri 15.000"
+  },
+  {
+    "id": "sf-20",
+    "nama": "Pulsa Smartfren 20.000",
+    "operator": "Smartfren",
+    "harga": 21500,
+    "unggulan": false,
+    "tersedia": false,
+    "gambar": "assets/gambar/smartfren.png",
+    "alt": "Logo Pulsa Reguler Smartfren 20.000"
+  }
+]

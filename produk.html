@@ -40,7 +40,7 @@
       <div class="container py-5">
         <div class="row py-lg-4">
           <div class="col-lg-8">
-            <p class="text-uppercase fw-bold text-primary small mb-2">Produk &amp; katalog</p>
+            <p class="text-uppercase fw-bold text-primary small mb-2">Produk & katalog</p>
             <h1 id="produk-title" class="display-4 fw-bold mb-3">Katalog Pulsa Reguler All Operator</h1>
             <p class="lead text-secondary mb-0">Pilihan pulsa reguler untuk Telkomsel, Indosat, XL, Axis, Tri, dan Smartfren, dengan nominal dan harga yang jelas sejak awal.</p>
           </div>
@@ -65,46 +65,10 @@
           <button type="button" class="filter-button" data-filter="Smartfren" aria-pressed="false">Smartfren</button>
         </div>
 
-        <p id="catalog-status" class="catalog-status" aria-live="polite">Menampilkan 4 contoh produk pulsa.</p>
-        <p id="produk-ringkasan" class="text-secondary">4 produk ditampilkan.</p>
+        <p id="catalog-status" class="catalog-status loading" aria-live="polite">Memuat data produk pulsa...</p>
+        <p id="produk-ringkasan" class="text-secondary">Memuat data produk...</p>
 
-        <div id="produk-dinamis" class="product-grid">
-          <article class="product-card" data-operator="Telkomsel">
-            <img class="product-card-image" src="assets/gambar/telkomsel.png" alt="Ilustrasi produk Pulsa Telkomsel 10.000" />
-            <div class="product-card-body">
-              <span class="product-badge product-badge-unggulan">Unggulan</span>
-              <h3 class="product-card-title">Pulsa Telkomsel 10.000</h3>
-              <p class="product-price">Rp12.000</p>
-            </div>
-          </article>
-
-          <article class="product-card" data-operator="Indosat">
-            <img class="product-card-image" src="assets/gambar/indosat.png" alt="Ilustrasi produk Pulsa Indosat 25.000" />
-            <div class="product-card-body">
-              <span class="product-badge product-badge-unggulan">Unggulan</span>
-              <h3 class="product-card-title">Pulsa Indosat 25.000</h3>
-              <p class="product-price">Rp26.500</p>
-            </div>
-          </article>
-
-          <article class="product-card" data-operator="Tri">
-            <img class="product-card-image" src="assets/gambar/tri.png" alt="Ilustrasi produk Pulsa Tri 15.000" />
-            <div class="product-card-body">
-              <span class="product-badge product-badge-reguler">Reguler</span>
-              <h3 class="product-card-title">Pulsa Tri 15.000</h3>
-              <p class="product-price">Rp16.500</p>
-            </div>
-          </article>
-
-          <article class="product-card" data-operator="XL/Axis">
-            <img class="product-card-image" src="assets/gambar/smartfren.png" alt="Ilustrasi produk Pulsa XL 50.000" />
-            <div class="product-card-body">
-              <span class="product-badge product-badge-reguler">Reguler</span>
-              <h3 class="product-card-title">Pulsa XL 50.000</h3>
-              <p class="product-price">Rp51.000</p>
-            </div>
-          </article>
-        </div>
+        <div id="produk-dinamis" class="product-grid"></div>
       </div>
     </section>
 
@@ -200,7 +164,7 @@
   </footer>
 
   <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
-  <script src="js/script.js"></script>
+  <script src="js/produk.js" defer></script>
 </body>
 
 </html>
