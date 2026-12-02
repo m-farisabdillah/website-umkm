@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="description" content="Sampaikan aduan transaksi atau saran pengembangan untuk Frist Digital Store melalui formulir simulasi frontend." />
+  <title>Kontak &amp; Pengaduan Pulsa | Frist Digital Store</title>
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+  <a class="visually-hidden-focusable position-absolute top-0 start-0 z-3 p-2 bg-primary text-white" href="#konten">Lewati ke konten utama</a>
+
+  <header class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+    <nav class="container" aria-label="Navigasi Utama">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <img src="assets/gambar/logo-website.png" alt="" width="36" height="36" />
+        <span>Frist Digital Store</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-menu" aria-controls="nav-menu" aria-expanded="false" aria-label="Buka menu navigasi">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav-menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="produk.html">Produk</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+          <li class="nav-item"><a class="btn btn-primary rounded-pill px-3 ms-lg-2 active" aria-current="page" href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="konten" class="flex-grow-1">
+    <section class="bg-body-tertiary border-bottom" aria-labelledby="kontak-title">
+      <div class="container py-5">
+        <div class="row py-lg-4">
+          <div class="col-lg-8">
+            <p class="text-uppercase fw-bold text-primary small mb-2">Kontak &amp; bantuan</p>
+            <h1 id="kontak-title" class="display-4 fw-bold mb-3">Kontak &amp; Layanan Pengaduan</h1>
+            <p class="lead text-secondary mb-0">Sampaikan aduan transaksi pulsa reguler maupun saran pengembangan untuk Frist Digital Store melalui formulir simulasi berikut.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5" aria-labelledby="form-kontak-title">
+      <div class="container">
+        <div class="col-lg-8">
+          <h2 id="form-kontak-title" class="fw-bold mb-3">Kirim Aduan atau Saran</h2>
+
+          <div class="alert alert-info" role="alert">
+            <p class="mb-0">Form ini merupakan simulasi frontend untuk proyek akademik dan tidak mengirimkan pesan ke server sungguhan.</p>
+          </div>
+
+          <form id="form-kontak" novalidate>
+            <div class="mb-3">
+              <label for="nama-lengkap" class="form-label">Nama Lengkap</label>
+              <input type="text" class="form-control" id="nama-lengkap" name="namaLengkap" placeholder="Masukkan nama lengkap Anda" required aria-describedby="error-nama-lengkap" />
+              <p id="error-nama-lengkap" class="error-message" aria-live="polite"></p>
+            </div>
+
+            <div class="mb-3">
+              <label for="kontak-balasan" class="form-label">Email atau No. HP</label>
+              <input type="text" class="form-control" id="kontak-balasan" name="kontakBalasan" placeholder="Contoh: nama@email.com atau 081234567890" required aria-describedby="error-kontak-balasan" />
+              <p id="error-kontak-balasan" class="error-message" aria-live="polite"></p>
+            </div>
+
+            <fieldset class="mb-3">
+              <legend class="form-label fs-6 fw-semibold">Jenis Pesan</legend>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="jenisPesan" id="jenis-pengaduan" value="Pengaduan Transaksi" required aria-describedby="error-jenis-pesan" />
+                <label class="form-check-label" for="jenis-pengaduan">Pengaduan Transaksi</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="jenisPesan" id="jenis-saran" value="Saran Layanan" required aria-describedby="error-jenis-pesan" />
+                <label class="form-check-label" for="jenis-saran">Saran Layanan</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="jenisPesan" id="jenis-pertanyaan" value="Pertanyaan Umum" required aria-describedby="error-jenis-pesan" />
+                <label class="form-check-label" for="jenis-pertanyaan">Pertanyaan Umum</label>
+              </div>
+              <p id="error-jenis-pesan" class="error-message" aria-live="polite"></p>
+            </fieldset>
+
+            <div class="mb-3">
+              <label for="isi-pesan" class="form-label">Isi Pengaduan / Saran</label>
+              <textarea class="form-control" id="isi-pesan" name="isiPesan" rows="4" placeholder="Tuliskan detail pengaduan transaksi pulsa atau saran Anda untuk Frist Digital Store..." required aria-describedby="error-isi-pesan"></textarea>
+              <p id="error-isi-pesan" class="error-message" aria-live="polite"></p>
+            </div>
+
+            <div class="form-check mb-3">
+              <input class="form-check-input" type="checkbox" id="setuju-simulasi" name="setujuSimulasi" required aria-describedby="error-setuju-simulasi" />
+              <label class="form-check-label" for="setuju-simulasi">Saya memahami bahwa pengiriman aduan/saran ini bersifat simulasi frontend.</label>
+              <p id="error-setuju-simulasi" class="error-message" aria-live="polite"></p>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2">
+              <button type="submit" class="btn btn-primary rounded-pill px-4">Kirim Aduan / Saran</button>
+              <button type="reset" class="btn btn-outline-secondary rounded-pill px-4">Reset Form</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-body-tertiary border-top border-bottom" aria-labelledby="status-preview-title">
+      <div class="container">
+        <div class="col-lg-8">
+          <h2 id="status-preview-title" class="fw-bold mb-3">Status &amp; Preview Umpan Balik</h2>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+          <section id="preview-kontak" class="preview-card" aria-labelledby="judul-preview" hidden>
+            <h3 id="judul-preview">Ringkasan Aduan / Saran (Simulasi)</h3>
+            <div id="preview-konten"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-body-tertiary border-top">
+    <div class="container py-5">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <a class="navbar-brand d-inline-flex align-items-center gap-2 fw-bold mb-2" href="index.html">
+            <img src="assets/gambar/logo-website.png" alt="" width="36" height="36" />
+            <span>Frist Digital Store</span>
+          </a>
+          <p class="text-secondary mb-0">Top-up pulsa reguler Telkomsel, Indosat, XL, Axis, Tri, dan Smartfren dengan proses yang sederhana.</p>
+        </div>
+
+        <nav class="col-6 col-lg-3" aria-label="Navigasi Footer">
+          <h2 class="text-uppercase small fw-bold text-secondary mb-3">Jelajahi</h2>
+          <ul class="list-unstyled d-grid gap-2 mb-0">
+            <li><a class="link-body-emphasis text-decoration-none" href="index.html">Beranda</a></li>
+            <li><a class="link-body-emphasis text-decoration-none" href="tentang.html">Tentang</a></li>
+            <li><a class="link-body-emphasis text-decoration-none" href="produk.html">Produk</a></li>
+            <li><a class="link-body-emphasis text-decoration-none" href="galeri.html">Galeri</a></li>
+            <li><a class="link-body-emphasis text-decoration-none" href="kontak.html" aria-current="page">Kontak</a></li>
+          </ul>
+        </nav>
+
+        <div class="col-6 col-lg-4">
+          <h2 class="text-uppercase small fw-bold text-secondary mb-3">Bantuan</h2>
+          <p class="text-secondary">Punya pertanyaan atau butuh bantuan? Formulir simulasi tersedia di halaman Kontak.</p>
+          <a class="link-primary fw-bold text-decoration-none" href="kontak.html">Hubungi kami</a>
+        </div>
+      </div>
+
+      <div class="border-top mt-4 pt-3 d-flex flex-column flex-sm-row justify-content-between gap-2 small text-secondary">
+        <p class="mb-0">© 2026 Frist Digital Store. Semua hak dilindungi.</p>
+        <p class="mb-0">Pulsa reguler · Semua operator · Proses cepat</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
