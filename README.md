@@ -13,9 +13,8 @@ Proyek ini disusun sebagai **Proyek Akhir (UAS P16)** mata kuliah **Pemrograman 
 * **NIM:** 60225094
 * **Kelas:** Informatika C
 * **Program Studi:** S1 Informatika, Fakultas Sains dan Teknologi, UIN K.H. Abdurrahman Wahid Pekalongan
-* **Repository GitHub:** `https://github.com/m-farisabdillah/<nama-repository>` *(sesuaikan dengan nama repo)*
-* **Live URL (GitHub Pages):** `https://m-farisabdillah.github.io/<nama-repository>/` *(isi setelah deploy)*
-* **Commit Hash Final:** `<isi-commit-hash-final>` *(jalankan `git rev-parse --short HEAD`)*
+* **Repository GitHub:** `https://github.com/m-farisabdillah/website-umkm.git`
+* **Live URL (GitHub Pages):** `https://m-farisabdillah.github.io/website-umkm/tree/proyek-uas`
 
 ---
 
