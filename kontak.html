@@ -3,9 +3,9 @@
 
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#ffffff" />
-  <meta name="description" content="Sampaikan aduan transaksi atau saran pengembangan untuk Frist Digital Store melalui formulir simulasi frontend." />
+  <meta name="description" content="Sampaikan aduan transaksi atau saran pengembangan untuk Frist Digital Store melalui formulir kontak resmi." />
   <title>Kontak & Pengaduan Pulsa | Frist Digital Store</title>
   <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css" />
   <link rel="stylesheet" href="css/style.css" />
@@ -42,7 +42,7 @@
           <div class="col-lg-8">
             <p class="text-uppercase fw-bold text-primary small mb-2">Kontak & bantuan</p>
             <h1 id="kontak-title" class="display-4 fw-bold mb-3">Kontak & Layanan Pengaduan</h1>
-            <p class="lead text-secondary mb-0">Sampaikan aduan transaksi pulsa reguler maupun saran pengembangan untuk Frist Digital Store melalui formulir simulasi berikut.</p>
+            <p class="lead text-secondary mb-0">Sampaikan aduan transaksi pulsa reguler maupun saran pengembangan untuk Frist Digital Store melalui formulir berikut.</p>
           </div>
         </div>
       </div>
@@ -54,20 +54,22 @@
           <h2 id="form-kontak-title" class="fw-bold mb-3">Kirim Aduan atau Saran</h2>
 
           <div class="alert alert-info" role="alert">
-            <p class="mb-0">Form ini merupakan simulasi frontend untuk proyek akademik dan tidak mengirimkan pesan ke server sungguhan.</p>
+            <p class="mb-0">Sampaikan kendala pengisian pulsa maupun saran pengembangan layanan Frist Digital Store melalui formulir di bawah ini. Tim kami akan menindaklanjuti pesan Anda melalui email pada jam operasional 06.00 - 23.00 WIB.</p>
           </div>
 
           <form id="form-kontak" novalidate>
             <div class="mb-3">
               <label for="nama-lengkap" class="form-label">Nama Lengkap</label>
-              <input type="text" class="form-control" id="nama-lengkap" name="namaLengkap" placeholder="Masukkan nama lengkap Anda" required aria-describedby="error-nama-lengkap" />
+              <input type="text" class="form-control" id="nama-lengkap" name="namaLengkap" placeholder="Masukkan nama lengkap Anda" required aria-describedby="hint-nama-lengkap error-nama-lengkap" />
+              <p id="hint-nama-lengkap" class="form-hint text-secondary small">Minimal 3 huruf.</p>
               <p id="error-nama-lengkap" class="error-message" aria-live="polite"></p>
             </div>
 
             <div class="mb-3">
-              <label for="kontak-balasan" class="form-label">Email atau No. HP</label>
-              <input type="text" class="form-control" id="kontak-balasan" name="kontakBalasan" placeholder="Contoh: nama@email.com atau 081234567890" required aria-describedby="error-kontak-balasan" />
-              <p id="error-kontak-balasan" class="error-message" aria-live="polite"></p>
+              <label for="email-balasan" class="form-label">Alamat Email</label>
+              <input type="email" class="form-control" id="email-balasan" name="emailBalasan" placeholder="Contoh: nama@email.com" required aria-describedby="hint-email-balasan error-email-balasan" />
+              <p id="hint-email-balasan" class="form-hint text-secondary small">Gunakan format email yang valid (contoh: nama@email.com).</p>
+              <span id="error-email-balasan" class="error-message" aria-live="polite"></span>
             </div>
 
             <fieldset class="mb-3">
@@ -89,13 +91,14 @@
 
             <div class="mb-3">
               <label for="isi-pesan" class="form-label">Isi Pengaduan / Saran</label>
-              <textarea class="form-control" id="isi-pesan" name="isiPesan" rows="4" placeholder="Tuliskan detail pengaduan transaksi pulsa atau saran Anda untuk Frist Digital Store..." required aria-describedby="error-isi-pesan"></textarea>
+              <textarea class="form-control" id="isi-pesan" name="isiPesan" rows="4" placeholder="Tuliskan detail pengaduan transaksi pulsa atau saran Anda untuk Frist Digital Store..." required aria-describedby="hint-isi-pesan error-isi-pesan"></textarea>
+              <p id="hint-isi-pesan" class="form-hint text-secondary small">Minimal 10 karakter.</p>
               <p id="error-isi-pesan" class="error-message" aria-live="polite"></p>
             </div>
 
             <div class="form-check mb-3">
               <input class="form-check-input" type="checkbox" id="setuju-simulasi" name="setujuSimulasi" required aria-describedby="error-setuju-simulasi" />
-              <label class="form-check-label" for="setuju-simulasi">Saya memahami bahwa pengiriman aduan/saran ini bersifat simulasi frontend.</label>
+              <label class="form-check-label" for="setuju-simulasi">Saya memastikan data dan isi pesan yang disampaikan sudah benar.</label>
               <p id="error-setuju-simulasi" class="error-message" aria-live="polite"></p>
             </div>
 
@@ -114,8 +117,10 @@
           <h2 id="status-preview-title" class="fw-bold mb-3">Status & Preview Umpan Balik</h2>
           <p id="form-status" class="form-status" aria-live="polite"></p>
           <section id="preview-kontak" class="preview-card" aria-labelledby="judul-preview" hidden>
-            <h3 id="judul-preview">Ringkasan Aduan / Saran (Simulasi)</h3>
+            <h3 id="judul-preview">Ringkasan Aduan / Saran Terkirim</h3>
+            <p class="small text-secondary mb-3">Catatan: Ringkasan data ini tercatat pada penyimpanan lokal peramban (localStorage) dan tidak dikirimkan ke server.</p>
             <div id="preview-konten"></div>
+            <button type="button" id="hapus-riwayat" class="btn btn-sm btn-outline-danger rounded-pill mt-3">Hapus Riwayat</button>
           </section>
         </div>
       </div>
@@ -146,7 +151,7 @@
 
         <div class="col-6 col-lg-4">
           <h2 class="text-uppercase small fw-bold text-secondary mb-3">Bantuan</h2>
-          <p class="text-secondary">Punya pertanyaan atau butuh bantuan? Formulir simulasi tersedia di halaman Kontak.</p>
+          <p class="text-secondary">Punya pertanyaan atau butuh bantuan? Gunakan formulir kontak untuk menghubungi tim kami.</p>
           <a class="link-primary fw-bold text-decoration-none" href="kontak.html">Hubungi kami</a>
         </div>
       </div>
@@ -159,6 +164,7 @@
   </footer>
 
   <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/kontak.js" defer></script>
 </body>
 
 </html>

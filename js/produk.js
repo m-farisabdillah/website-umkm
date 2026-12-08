@@ -7,7 +7,7 @@ const catalogStatus = document.querySelector("#catalog-status");
 const catalogSummary = document.querySelector("#produk-ringkasan");
 const featuredGrid = document.querySelector("#layanan-unggulan");
 const filterButtons = Array.from(document.querySelectorAll("[data-filter]"));
-
+  
 const state = {
   products: [],
   filter: DEFAULT_OPERATOR,
@@ -25,8 +25,13 @@ function getValidFilters() {
 function getStoredFilter() {
   try {
     const stored = localStorage.getItem(STORAGE_KEY);
-    if (stored && getValidFilters().includes(stored)) {
-      return stored;
+    if (!stored) {
+      return DEFAULT_OPERATOR;
+    }
+
+    const parsed = JSON.parse(stored);
+    if (typeof parsed === "string" && getValidFilters().includes(parsed)) {
+      return parsed;
     }
   } catch {
     return DEFAULT_OPERATOR;
@@ -36,8 +41,12 @@ function getStoredFilter() {
 }
 
 function saveFilter(filter) {
+  if (typeof filter !== "string" || !getValidFilters().includes(filter)) {
+    return;
+  }
+
   try {
-    localStorage.setItem(STORAGE_KEY, filter);
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(filter));
   } catch {
     return;
   }
